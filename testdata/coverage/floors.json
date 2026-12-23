@@ -123,9 +123,9 @@
       "reason": "the release preflight: it refuses a release when the CHANGELOG, the vectors or any workflow on the tagged commit is wrong, so a gap here lets a bad release through. Re-measured 2026-12-20 at 75.26% with go1.26.3 after preflight gained golden-vector regeneration; the floor was raised from 71.4 to 75.2."
     },
     "github.com/soroauth/soroauth-go/scripts/changelog-check": {
-      "measured": 28.5,
-      "floor": 28.4,
-      "reason": "the CHANGELOG gate: blocks a release when a feat/fix commit has no Unreleased entry. 28.5% is low for something with that authority -- most of the parsing and the pull-request fallback are untested -- and raising it is worth doing"
+      "measured": 90.4,
+      "floor": 90.4,
+      "reason": "the CHANGELOG gate: blocks a release when a feat/fix commit has no Unreleased entry. Re-measured 2026-12-23 with GOTOOLCHAIN=go1.26.3 go test -coverprofile=coverage.out -covermode=atomic ./scripts/changelog-check (90.4%), after covering commit-message and changelog parsing, the pull-request fallback including a malformed event payload, the comparison-base precedence, and an end-to-end run against a temporary git repository"
     },
     "github.com/soroauth/soroauth-go/scripts/cibudget": {
       "measured": 80.95,
