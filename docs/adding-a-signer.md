@@ -60,13 +60,13 @@ credentials.
 
 The complete, minimal implementation is
 [`internal/readmesnippets/custom_signer.go`](../internal/readmesnippets/custom_signer.go).
-It is a whole signer, not a sketch: a stable `Address`, a `Sign` that checks
-its context before touching the key, signs the payload, verifies its own
-signature before returning, and builds the classic account signature value.
-Its conformance is proved by `custom_signer_conformance_test.go` in the
-repository root, which runs the same `signertest` suite shown above. Start by copying that file into your
-adapter and changing only what your backend needs; if the conformance test
-still passes, the contract is met.
+It is a whole signer, not a sketch: a stable `Address`, a `Sign` that checks its
+context before touching the key, signs the payload, verifies its own signature
+before returning, and builds the classic account signature value. Its
+conformance is proved by `custom_signer_conformance_test.go` in the repository
+root, which runs the same `signertest` suite shown above. Start by copying that
+file into your adapter and changing only what your backend needs; if the
+conformance test still passes, the contract is met.
 
 ## GCP KMS example
 
