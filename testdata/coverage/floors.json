@@ -83,9 +83,9 @@
       "reason": "the documentation site generator and internal link/anchor checker: a bug here ships broken links or omits docs"
     },
     "github.com/soroauth/soroauth-go/server": {
-      "measured": 66.1,
-      "floor": 66.1,
-      "reason": "the HTTP verification service: it must never report cannot-check as verified"
+      "measured": 79.3,
+      "floor": 79.3,
+      "reason": "the HTTP verification service: it must never report cannot-check as verified. Re-measured 2026-12-23 with GOTOOLCHAIN=go1.26.3 go test -coverprofile=coverage.out -covermode=atomic ./server (79.3%), after adding coverage for the cannot-check verdict on contract addresses, truncated and empty request bodies, and the property that no request shape reports an unverifiable signature as verified"
     },
     "github.com/soroauth/soroauth-go/rpcflow/rpcfixture": {
       "measured": 72.61,
