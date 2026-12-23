@@ -153,9 +153,9 @@
       "reason": "decides whether a vulnerability in a published artifact opens an issue (severity threshold, de-duplication against open issues); a regression either buries a real finding in the job summary or floods duplicates"
     },
     "github.com/soroauth/soroauth-go/server": {
-      "measured": 66.1,
-      "floor": 66.1,
-      "reason": "the HTTP verification service: it must never report cannot-check as verified"
+      "measured": 79.4,
+      "floor": 79.4,
+      "reason": "the HTTP verification service: it must never report cannot-check as verified. Re-measured 2026-12-23 with GOTOOLCHAIN=go1.26.3 go test -coverprofile=coverage.out -covermode=atomic ./server (79.4%), after adding coverage for the cannot-check verdict on contract addresses, truncated and empty request bodies, and the property that no request shape reports an unverifiable signature as verified"
     },
     "github.com/soroauth/soroauth-go/signertest": {
       "measured": 81.3,
